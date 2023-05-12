@@ -103,10 +103,10 @@
 
 ## Alunos Palmira
 
-Abner
-Amanda G
-Amanda T
-Ana
+### Abner
+### Amanda G
+### Amanda T
+### Ana
 Bruna
 Deivid
 Gabriel H
