@@ -32,9 +32,9 @@
 
 * 
 
-### Gabriel
+### Gabriel H
 
-* 
+* https://kung332.github.io/mae/
 
 ### Gabriela
 
