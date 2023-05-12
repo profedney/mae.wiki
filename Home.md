@@ -34,7 +34,7 @@
 
 ### Gabriel 
 
-* https://kung332.github.io/mae/
+* 
 
 ### Gabriela
 
