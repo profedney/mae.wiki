@@ -68,7 +68,7 @@
 
 ### Mickael
 
-* https://github.com/MICKAELSOUS4/mae
+* https://mickaelsous4.github.io/mae/
 
 ### Rafael
 
