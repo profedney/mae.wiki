@@ -94,8 +94,8 @@
 * 
 
 ### Vinicius
-https://viniciuscanat.github.io/MamaeEuTeamo/
-* 
+
+* https://viniciuscanat.github.io/MamaeEuTeamo/
 
 ### Wendell
 
