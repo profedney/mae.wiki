@@ -108,7 +108,7 @@
 ### Amanda G
 * https://amandaanaju23.github.io/mae/
 ### Amanda T
-https://amanda2363.github.io/MAE/
+* https://amanda2363.github.io/MAE/
 ### Ana
 ### Bruna
 ### Deivid
