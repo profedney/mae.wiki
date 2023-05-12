@@ -80,21 +80,21 @@
 
 ### Taís
 
-
+* 
 
 ### Victor
 
-
+* 
 
 ### Victória
 
-
+* 
 
 ### Vinicius
 
-
+* 
 
 ### Wendell
 
-
+* 
 
