@@ -68,7 +68,7 @@
 
 ### Mickael
 
-* https://mickaelsous4.github.io/mamys/
+* http://127.0.0.1:8042/index.html
 
 ### Rafael
 
@@ -95,7 +95,7 @@
 * 
 
 ### Vinicius
-https://viniciuscanat.github.io/MamaeEuTeamo/
+
 * 
 
 ### Wendell
