@@ -8,75 +8,75 @@
 
 ### Alisson
 
-
+* 
 
 ### Christyan
 
-
+* 
 
 ### Eduardo
 
-
+* 
 
 ### Felipe A
 
-
+* 
 
 ### Felipe S
 
-
+* 
 
 ### Fernando
 
-
+* 
 
 ### Gabriel
 
-
+* 
 
 ### Gabriela
 
-
+* 
 
 ### Izabella
 
-
+* 
 
 ### João
 
-
+* 
 
 ### Kaique
 
-
+* 
 
 ### Lucas
 
-
+* 
 
 ### Marcos A
 
-
+* 
 
 ### Marcos R
 
-
+* 
 
 ### Mickael
 
-
+* 
 
 ### Rafael
 
-
+* 
 
 ### Ramon
 
-
+* 
 
 ### Ruan
 
-
+* 
 
 ### Taís
 
