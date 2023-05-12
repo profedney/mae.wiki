@@ -103,3 +103,33 @@
 
 ## Alunos Palmira
 
+Abner
+Amanda G
+Amanda T
+Ana
+Bruna
+Deivid
+Gabriel H
+Gabriel R
+Gabrielly
+Giovanna
+Isabelly
+João
+J Gomes
+J Brunetti
+J Lopes
+Kauan A
+Kauan E
+Kaue
+Lucas
+Melissa
+Nicolas
+Otávio
+Pedro
+Raquel
+Rayssa
+Thaiany
+Thiago D
+Thiago R
+Wagner
+
