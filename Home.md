@@ -27,8 +27,7 @@
 
 ### Felipe S
 
-* https://notehg.github.io/mae/
-
+* https://notehg.github.io/cartao-mae/
 ### Fernando
 
 * 
