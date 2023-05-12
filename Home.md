@@ -63,7 +63,6 @@
 ### Marcos R
 
 * https://coutinhoou.github.io/dia-das-maes/
-* https://github.com/coutinhoou/dia-das-maes
 
 ### Mickael
 
