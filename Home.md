@@ -106,6 +106,7 @@
 * link dia das mães https://jezrreloriginal.github.io/MAES/
 
 ### Amanda G
+* https://amandaanaju23.github.io/mae/
 ### Amanda T
 ### Ana
 ### Bruna
