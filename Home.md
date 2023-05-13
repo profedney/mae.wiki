@@ -3,6 +3,7 @@
 ### Prof. Edney
 
 * https://profedney.github.io/mae/
+* https://profedney.github.io/maedeia/
 
 
 
