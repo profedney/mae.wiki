@@ -6,6 +6,48 @@
 * https://profedney.github.io/maedeia/
 * https://profedney.github.io/maeisa/
 
+## Alunos 2024 -  Maria Auxiliadora
+
+### Daniel
+
+* https://
+
+
+### Gustavo
+
+* https://
+
+
+### Isabela
+
+* https://
+
+
+### Jhonathan
+
+* https://
+
+### João
+
+* https://
+
+
+### Maria Eduarda
+
+* https://
+
+
+### Tatiane
+
+* https://
+
+
+### Vinicius
+
+* https://
+
+
+
 
 
 ## Alunos Marta
