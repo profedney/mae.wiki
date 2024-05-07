@@ -6,7 +6,7 @@
 * https://profedney.github.io/maedeia/
 * https://profedney.github.io/maeisa/
 
-## Alunos 2024 -  Maria Auxiliadora
+## :woman: Alunos 2024 -  Maria Auxiliadora
 
 ### Daniel
 
