@@ -14,48 +14,10 @@
 
 * https://alissoned.github.io/Mae/
 
-### Christyan
-
-* 
-
-### Eduardo
-
-* 
-
-### Felipe A
-
-* 
 
 ### Felipe S
 
 * https://notehg.github.io/cartao-mae/
-### Fernando
-
-* 
-
-### Gabriel 
-
-* 
-
-### Gabriela
-
-* 
-
-### Izabella
-
-* 
-
-### João
-
-* 
-
-### Kaique
-
-* 
-
-### Lucas
-
-* 
 
 ### Marcos A
 
@@ -89,10 +51,6 @@
 
 * https://gamerzinbr259.github.io/Maes/
 
-### Victória
-
-* 
-
 ### Vinicius
 
 * https://viniciuscanat.github.io/MamaeEuTeamo/
@@ -123,78 +81,25 @@
 
 * https://xxbrunisxx.github.io/mami/
 
-### Deivid
-
-
 ### Gabriel H
 
 * https://kung332.github.io/mae/
-
-### Gabriel R
 
 ### Gabrielly
 
 * https://blackwindow0000.github.io/diadasmaes.py/
 
-### Giovanna
-
-
-### Isabelly
-
-
-### João
-
-
-### J Gomes
-
-
-### J Brunetti
-
-
-### J Lopes
-
-
-### Kauan A
-
-
-### Kauan E
-
-
-### Kaue
-
-
-### Lucas
-
-
-### Melissa
-
-
-### Nicolas
-
-
 ### Otávio 
 
 * https://otaviomd12.github.io/Dia-das-Maes/
-
-### Pedro
-
 
 ### Raquel
 
 * https://kekeldaquebrada.github.io/diadasmaes/
 
-### Rayssa
-
-
-### Thaiany
-
-
 ### Thiago D
 
 * https://thiiagodantas.github.io/M-e/
-
-### Thiago R
-
 
 ### Wagner
 
