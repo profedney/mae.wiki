@@ -25,7 +25,7 @@
 
 ### Jhonathan
 
-* https://github.com/jhowMarqs/JogoDiaDasMaes
+* https://jhowmarqs.github.io/JogoDiaDasMaes/
 
 ### João
 
